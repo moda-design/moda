@@ -147,8 +147,10 @@ take. `moda voice capabilities` lists these models (they are not on
   lists Fish's licensed voices, celebrity and creator voices such as Uncle Roger
   included (`--category community` for popular community voices). A Fish voice
   renders only on a `fishaudio-native-…` model: `fishaudio-native-s2.1-pro` by
-  default, `fishaudio-native-drama-3` for performances (word tags such as
-  `<whisper>…</whisper>`). Direct them with free-form `[bracket]` cues; spell a
+  default; `fishaudio-native-s3-pro`, Fish's newest and recommended model at the
+  same price, for steadier reads of names and numbers in 68 languages;
+  `fishaudio-native-drama-3` for performances. S3 Pro and Drama 3 take word tags
+  such as `<whisper>…</whisper>`. Direct them with free-form `[bracket]` cues; spell a
   pronunciation into the script or as `<|phoneme_start|>T AH0 M EY1 T OW0<|phoneme_end|>`.
   No timings, no re-voicing, no dictionaries.
 - **Re-voice a performance.** `--mode speech_to_speech --model elevenlabs-native-sts-multilingual-v2 --voice vox_… --source-audio take.mp3`
