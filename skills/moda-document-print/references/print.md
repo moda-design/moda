@@ -43,9 +43,12 @@ different ask.
 
 A print piece is read UP CLOSE and held still. Pack the page: icons, dividers,
 stat rows, cards, captions and footers all carry structure. A layout that looks
-generous on a screen looks empty in the hand. Body type sits around 11px at
-Letter scale with an 11px floor — smaller than any screen piece, and correct,
-because the reader's eye is 40cm away and the output is 300dpi.
+generous on a screen looks empty in the hand. Body type defaults to around 11px
+(8.25 pt) at Letter scale with an 11px floor — smaller than any screen piece, and
+correct, because the reader's eye is 40cm away and the output is 300dpi. A size
+the user, brand kit, or team memory sets wins over that default, the floor
+included; at 96 px per inch, convert pt at 1 pt = 4/3 px (9 pt = 12px,
+12 pt = 16px).
 
 ## What changes versus screen
 
@@ -60,7 +63,7 @@ because the reader's eye is 40cm away and the output is 300dpi.
   fidelity matters.
 - **Type can go smaller**, which is why the density floor above sits under any
   screen piece's. Very small contact type still risks legibility on press, so
-  don't undercut it.
+  don't undercut it on your own.
 
 Unsure whether a palette survives the press? `moda ask "will this brand kit's
 gradient print cleanly on uncoated stock, or should I flatten it to solids?"`.

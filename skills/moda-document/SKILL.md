@@ -55,9 +55,10 @@ One page or fifty — the page count changes the plan, not the skill.
    Uploaded PDF/DOCX/XLSX? Moda designs NEW pages grounded in that content —
    it never edits inside the uploaded file. Every source number survives.
 3. **Plan** the layout per references/document-design.md, then compute the
-   type ladder (references/design-quality.md; 816×1056 → body ≈ 11px, floor
-   11px). Brand kit in play → LOOK at its assets before settling the concept
-   (references/brand.md).
+   default type ladder (references/design-quality.md; 816×1056 → body ≈ 11px =
+   8.25 pt, floor 11px); a size from the user, brand kit, or team memory wins
+   (12 pt = 16px). Brand kit in play → LOOK at its assets before settling the
+   concept (references/brand.md).
 4. **Imagery by document type**: report covers and section breaks earn
    generated art (`moda media generate-image`, styled to the brand); a dense
    text-only document is a legitimate vector-only choice. State which.

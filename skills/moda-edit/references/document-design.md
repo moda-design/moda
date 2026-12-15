@@ -24,7 +24,7 @@ business card, resume, certificate, invitation, menu, merch, and a poster or
 flyer going to press. Build the one piece, where a second page means the
 reverse side — never a second concept.
 
-Default page size is US Letter: `moda canvas create --name … --size 816x1056` (A4: 794×1123). Typography is the document ladder — body ≈ 11px at US-Letter size, floor 11px (compute per references/design-quality.md).
+Default page size is US Letter: `moda canvas create --name … --size 816x1056` (A4: 794×1123). Typography defaults to the document ladder — body ≈ 11px (8.25 pt) at US-Letter size, floor 11px (compute per references/design-quality.md). A size the user, brand kit, or team memory sets wins over it, the floor included. Pages are 96 px per inch, so convert pt at 1 pt = 4/3 px (12 pt = 16px).
 
 ## Making it good
 

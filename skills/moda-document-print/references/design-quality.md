@@ -38,7 +38,7 @@ Target scope: recreate the smallest region the request implies. If the user name
 
 ## Typography — compute the ladder from the canvas you chose
 
-Type sizing is a formula, not a vibe. Body size anchors everything:
+Type sizing is a formula, not a vibe. Body size anchors everything. The ladder below is the DEFAULT: use it only where the user, the brand kit, or team memory sets no size of its own. A size set there outranks the ladder, the floor included, in both directions: a body size replaces body and every other role scales from it by the same ratios, a minimum replaces the floor, and a size for one role replaces that role.
 
 ```
 body_px = max(base_pct × min(canvas_width, canvas_height), floor_px)
@@ -51,9 +51,11 @@ Per viewing context:
 | Projected (read across a room) | slides, video | 0.037 | 18px |
 | Feed (bold at thumb-scroll scale) | social, carousel | 0.042 | 28px |
 | Web ad (small banners, stays proportionate) | web-ads | 0.050 | 11px |
-| Document (read up close) | pdf, prints | 0.014 | 11px |
+| Document (read up close) | pdf, prints | 0.014 | 11px (8.25 pt) |
 
-Every other role is a multiple of body, and no role ever goes below the floor:
+Document canvases are laid out at 96 px per inch, so 1 pt = 4/3 px (9 pt = 12px, 10 pt ≈ 13.3px, 12 pt = 16px). Convert every size given in pt before you compare or apply it.
+
+Every other role is a multiple of body, and no default role goes below the floor:
 
 | Role | × body |
 |---|---|
@@ -67,10 +69,10 @@ Every other role is a multiple of body, and no role ever goes below the floor:
 **Worked examples** (compute yours the same way — do the arithmetic explicitly, don't estimate):
 
 - **1920×1080 deck** (projected): body = max(0.037 × 1080, 18) ≈ **40px**. Hero 240–320, headline 96–144, subhead 52–72, caption 28–34, KPI 120–480.
-- **816×1056 one-pager** (document): body = max(0.014 × 816, 11) ≈ **11px**. Headline 27–41, subhead 15–21, caption 11 (floor), KPI 34–137.
+- **816×1056 one-pager** (document): body = max(0.014 × 816, 11) ≈ **11px (8.25 pt)**. Headline 27–41, subhead 15–21, caption 11 (floor), KPI 34–137.
 - **1080×1080 social post** (feed): body = max(0.042 × 1080, 28) ≈ **45px**. Hero 270–363, headline 109–163, subhead 59–82, caption 32–39.
 
-The FLOOR is the one hard rule — never go below it; **cut copy before shrinking type**. The per-role sizes are calibrated starting points, not compliance targets: deviate when the layout calls for it, and judge type by legibility, the floor, and hierarchy contrast. Make hierarchy contrast deliberate; evenly-sized type reads timid.
+The FLOOR bounds only your own choices: never shrink type below it on your own (to fit overflow, say); **cut copy instead**. The per-role sizes are calibrated starting points, not compliance targets: deviate when the layout calls for it, and judge type by legibility, the floor, and hierarchy contrast. Make hierarchy contrast deliberate; evenly-sized type reads timid.
 
 **Device-accurate UI mockups are the exception**: match real OS sizes, never scale to the canvas. Mobile: screen heading 32–48px, section title 22–28px, body 16–17px (never below 16), caption 13–15px, touch targets ≥44pt. Desktop: hero 56–112px, section title 24–32px, body 14–16px, caption 12–13px.
 

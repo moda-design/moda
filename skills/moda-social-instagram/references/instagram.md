@@ -40,8 +40,8 @@ Only text, logos, CTAs and focal points respect the zones.
 
 Computed from the feed context, not invented: body ≈ 45px, floor 28px. Headline
 sizes follow the piece — 90–140px for a hook slide, 60–80px for a statement post.
-The floor is hard: below 28px, IG's own compression eats the strokes. Cut copy
-before shrinking type; a feed image is read at arm's length on a phone.
+Never go below the floor on your own: below 28px, IG's own compression eats the
+strokes. Cut copy before shrinking type; a feed image is read at arm's length on a phone.
 
 ## Grid strategy (when the ask is a series)
 
