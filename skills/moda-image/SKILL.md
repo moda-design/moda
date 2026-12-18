@@ -59,7 +59,7 @@ user's own file in the team drive first when you want a durable ref.
 4. **Outpaint takes no prompt** and cannot be steered with words — it continues
    what is already in frame. Give it `--aspect-ratio` OR per-side pixels, never
    both; limits are 2048px on a side and 4MP for the expanded canvas, and the
-   price counts source + result, so a bigger source costs more.
+   price depends on mode and expanded canvas size in whole MP.
 5. **Look at the result with your own vision** before describing it. Nothing
    falls back silently: a miss is a refined prompt or a different model.
 6. Brand in play? `moda brand show [KIT] --json`, then prompt to its palette and
