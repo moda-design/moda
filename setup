@@ -12,8 +12,7 @@ installed=""
 # Skills that earlier installs shipped and this one does not: removed from each
 # harness directory below so a re-run of setup switches them off on a machine
 # that already has them. A symlinked copy (a developer's live checkout) is left
-# alone. Kept equal to skills_taxonomy.DISABLED_SKILLS by
-# scripts/export-mirror.py --check.
+# alone. scripts/export-mirror.py --check refuses a name that still ships.
 RETIRED_SKILLS="moda-video-demo"
 
 # Runtime state that must never be installed. Mirrors
